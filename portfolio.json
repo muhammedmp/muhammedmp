@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Muhammed MP — Digital Marketer & Brand Builder",
+    "description": "Muhammed MP is a freelance digital marketer, creative thinker and brand builder in Calicut, Kerala.",
+    "website": "https://muhammedmp.com",
+    "location": "Calicut, Kerala"
+  },
+  "theme": {
+    "background": "#000000",
+    "accent": "#D85A30",
+    "text": "#FFFFFF",
+    "secondaryText": "#B3B3B3",
+    "secondaryBackground": "#121212"
+  },
+  "identity": {
+    "name": "Muhammed MP",
+    "role": [
+      "Freelance digital marketer",
+      "Creative thinker",
+      "Brand builder"
+    ],
+    "email": "mhdmp.digital@gmail.com",
+    "phone": "+91 9746239500",
+    "whatsapp": "https://wa.me/919746239500",
+    "instagram": "https://www.instagram.com/mpdigitalstrategist/",
+    "linkedin": null,
+    "logo": "MP LOGO NEW.png",
+    "profilePhoto": "photo.jpg"
+  },
+  "sections": [
+    {
+      "id": "home",
+      "title": "Freelance digital marketer. Creative thinker. Brand builder.",
+      "intro": "I bring strategy and imagination together to help ideas find their voice, reach the right people, and become brands worth remembering.",
+      "actions": [
+        {
+          "label": "See my work",
+          "href": "#projects"
+        },
+        {
+          "label": "Let’s talk",
+          "href": "#contact"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "title": "My story",
+      "statement": "My work brings together strategy and creativity: SEO, social media, content, video editing, and design.",
+      "story": [
+        "I’m Muhammed, a digital marketer and creative thinker from Calicut. My path started with curiosity: how does a piece of content catch your eye, and what makes a brand stay with you?",
+        "Exploring content creation, design, and digital marketing through hands-on projects taught me to make ideas clear and considered. I keep learning by doing, shaping a creative approach that gives every brand both direction and character."
+      ]
+    },
+    {
+      "id": "services",
+      "title": "What I do",
+      "tagline": "Ideas, strategy, and creativity, built to make an impact.",
+      "items": [
+        {
+          "number": "01",
+          "name": "Search Engine Optimization",
+          "description": "Improve how people discover your brand with thoughtful, search-led foundations."
+        },
+        {
+          "number": "02",
+          "name": "Social Media Marketing",
+          "description": "Build a consistent social presence that gives your audience a reason to engage."
+        },
+        {
+          "number": "03",
+          "name": "Search Engine Marketing",
+          "description": "Plan focused campaigns that connect a clear message with active intent."
+        },
+        {
+          "number": "04",
+          "name": "Content Marketing",
+          "description": "Turn useful ideas into relevant stories across the places your audience spends time."
+        },
+        {
+          "number": "05",
+          "name": "Video Editing",
+          "description": "Shape footage, sound, and pace into crisp visual stories with a point of view."
+        },
+        {
+          "number": "06",
+          "name": "Graphic Design",
+          "description": "Create distinctive visual assets that make communication feel intentional."
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Tools I use",
+      "items": [
+        {
+          "name": "After Effects",
+          "description": "Creating engaging visual stories through motion graphics and video editing."
+        },
+        {
+          "name": "HTML",
+          "description": "Building structured and responsive web experiences."
+        },
+        {
+          "name": "CSS",
+          "description": "Designing visually engaging interfaces with modern layouts and styling."
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Selected explorations",
+      "items": [
+        {
+          "title": "Poster Designs",
+          "category": "Art direction",
+          "placeholder": true,
+          "image": null
+        },
+        {
+          "title": "Logo & Typography",
+          "category": "Identity",
+          "placeholder": true,
+          "image": null
+        },
+        {
+          "title": "Social Media Banners",
+          "category": "Social",
+          "placeholder": true,
+          "image": null
+        },
+        {
+          "title": "Motion Reel",
+          "category": "Motion",
+          "placeholder": true,
+          "image": null
+        },
+        {
+          "title": "Creative Campaigns",
+          "category": "Concept",
+          "placeholder": true,
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "journey",
+      "title": "Learning by making",
+      "items": [
+        {
+          "period": "2023–2026",
+          "title": "Degree",
+          "organization": "University of Calicut"
+        },
+        {
+          "period": "2026",
+          "title": "Professional Training",
+          "organization": "Root Media"
+        },
+        {
+          "period": "2026",
+          "title": "Digital Marketing"
+        },
+        {
+          "period": "2026",
+          "title": "Video Editing"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Have an idea? Let’s make it happen.",
+      "form": {
+        "fields": [
+          "name",
+          "email",
+          "service",
+          "message"
+        ],
+        "submission": "Open WhatsApp with a prefilled message; no email is sent or data stored on the site."
+      },
+      "faqs": [
+        {
+          "question": "How quickly do you respond?",
+          "answer": "I usually reply within one or two working days. For a quicker conversation, message me on WhatsApp."
+        },
+        {
+          "question": "Do you offer consultations?",
+          "answer": "Yes. Share context about your project and we can arrange an introductory conversation to understand what would help."
+        },
+        {
+          "question": "What should I include in my message?",
+          "answer": "A short description of your idea, the service you have in mind, your goals, and useful timing or reference details is a great start."
+        },
+        {
+          "question": "How does your pricing work?",
+          "answer": "Pricing depends on scope, deliverables, and timeline. Once I understand the project, I can share a clear estimate before work begins."
+        }
+      ]
+    }
+  ],
+  "socialLinks": {
+    "instagram": "https://www.instagram.com/mpdigitalstrategist/",
+    "linkedin": null
+  }
+}

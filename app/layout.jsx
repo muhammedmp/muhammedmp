@@ -1,0 +1,3 @@
+import './globals.css';
+export const metadata={title:'Muhammed M P — Digital Marketer & Creative Partner',description:'Muhammed M P is a digital marketer in Calicut, Kerala, working across SEO, social media, SEM, content, video editing and graphic design.',metadataBase:new URL('https://muhammedmp.com'),icons:{icon:'/icon.png'},openGraph:{title:'Muhammed M P — Digital Marketer & Creative Partner',description:'Strategy, story and design for brands ready to be remembered.',url:'https://muhammedmp.com',siteName:'Muhammed M P',type:'website'}};
+export default function RootLayout({children}){return <html lang="en"><body>{children}</body></html>}
