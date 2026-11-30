@@ -15,3 +15,86 @@
 .timeline.is-ready .timeline-item.is-active{opacity:1;transform:translateY(0)}
 .timeline.is-static .timeline-rule b{transform:scaleY(1)}
 .timeline.is-static .timeline-item{opacity:1;transform:none}
+
+/* Extra depth and motion for the portfolio's editorial visual system. */
+.hero-orb{background-size:150% 150%;animation:orb-breathe 9s ease-in-out infinite alternate}
+@keyframes orb-breathe{from{background-position:20% 45%;filter:blur(3px)}to{background-position:80% 55%;filter:blur(9px)}}
+.eyebrow i{animation:status-pulse 2.4s ease-out infinite}
+@keyframes status-pulse{0%,100%{box-shadow:0 0 0 0 rgba(216,90,48,.35)}50%{box-shadow:0 0 0 8px rgba(216,90,48,0)}}
+.header nav a{position:relative}
+.header nav a:after{content:'';position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:var(--orange);transition:right .3s cubic-bezier(.2,.8,.2,1)}
+.header nav a:hover:after,.header nav a:focus-visible:after{right:0}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.service-card{transition:transform .45s cubic-bezier(.2,.8,.2,1),background .35s, border-color .35s}
+.service-card:hover{transform:translateY(-5px);background:linear-gradient(145deg,rgba(216,90,48,.045),transparent 68%)}
+.project-art{isolation:isolate}
+.project-art:after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(145deg,rgba(216,90,48,.12),transparent 45%,rgba(0,0,0,.18));opacity:.45;transition:opacity .45s}
+.project-card:hover .project-art:after,.project-card:focus-visible .project-art:after{opacity:.9}
+.project-image-frame img{transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .6s}
+.project-card:hover .project-image-frame img,.project-card:focus-visible .project-image-frame img{transform:scale(1.055);filter:saturate(1.12)}
+.project-overlay{z-index:3;transform:translateY(8px);transition:opacity .35s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.project-card:hover .project-overlay,.project-card:focus-visible .project-overlay{transform:translateY(0)}
+.poster,.type-art,.campaign-art,.social-art,.motion-art>div{transition:transform .65s cubic-bezier(.2,.8,.2,1),box-shadow .65s}
+.project-card:hover .poster{transform:rotate(-2deg) scale(1.035);box-shadow:0 34px 90px #000b}
+.project-card:hover .type-art{transform:rotate(-4deg) scale(1.035)}
+.project-card:hover .campaign-art{transform:rotate(1deg) scale(1.035)}
+.project-card:hover .social-art{transform:translateY(-4px)}
+.project-card:hover .motion-art>div{transform:scale(1.06)}
+.skill-track b{transition:filter .4s}
+.skill:hover .skill-track b{filter:drop-shadow(0 0 5px rgba(216,90,48,.8))}
+.timeline-item>i{box-shadow:0 0 0 0 rgba(216,90,48,.35)}
+.timeline-item.is-seen>i{animation:journey-pulse 1.8s ease-out 1}
+@keyframes journey-pulse{0%{box-shadow:0 0 0 0 rgba(216,90,48,.45)}100%{box-shadow:0 0 0 12px rgba(216,90,48,0)}}
+.wa-float{animation:wa-arrive .7s .8s both cubic-bezier(.2,.8,.2,1)}
+@keyframes wa-arrive{from{opacity:0;transform:translateY(16px) scale(.85)}to{opacity:1;transform:translateY(0) scale(1)}}
+.contact-cta{position:relative;isolation:isolate;overflow:hidden;transition:color .35s,padding .35s}
+.contact-cta:before{content:'';position:absolute;z-index:-1;inset:0;background:var(--orange);transform:translateY(101%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.contact-cta:hover{padding-inline:14px;color:var(--white)}
+.contact-cta:hover:before{transform:translateY(0)}
+.contact-cta:hover svg{color:var(--white)}
+@media(max-width:760px){.service-card:hover{transform:none}.project-art:after{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.hero-orb,.eyebrow i,.wa-float,.timeline-item.is-seen>i{animation:none}.project-image-frame img,.service-card,.poster,.type-art,.campaign-art,.social-art,.motion-art>div{transition:none}}
+
+/* Contact page and accessible FAQ accordion. */
+.contact-top{align-items:start;display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(48px,9vw,140px);margin:58px 0 76px}
+.contact-copy{max-width:540px}
+.contact-overline{color:var(--orange);font:10px var(--display);letter-spacing:.15em;margin:0 0 24px}
+.contact-title{font-size:clamp(60px,8vw,112px)}
+.contact-intro{max-width:430px;color:var(--soft);font-size:14px;line-height:1.9;margin:28px 0 0}
+.contact-form-wrap{padding:clamp(24px,4vw,48px);border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.008));box-shadow:0 22px 70px rgba(0,0,0,.18)}
+.inquiry-form{display:grid;grid-template-columns:1fr 1fr;gap:24px 18px}
+.inquiry-form label{display:flex;flex-direction:column;gap:10px;color:var(--soft);font:9px var(--display);letter-spacing:.13em;text-transform:uppercase}
+.inquiry-form label:nth-child(n+3){grid-column:1/-1}
+.inquiry-form input,.inquiry-form select,.inquiry-form textarea{width:100%;border:0;border-bottom:1px solid rgba(255,255,255,.2);border-radius:0;background:transparent;color:var(--white);padding:12px 0;font:13px var(--body);letter-spacing:0;text-transform:none;outline:none;transition:border-color .25s,background .25s}
+.inquiry-form input:focus,.inquiry-form select:focus,.inquiry-form textarea:focus{border-color:var(--orange)}
+.inquiry-form input::placeholder,.inquiry-form textarea::placeholder{color:#777}
+.inquiry-form select{color:var(--soft)}
+.inquiry-form select option{background:#171717;color:var(--white)}
+.inquiry-form textarea{resize:vertical;min-height:90px}
+.inquiry-form .form-submit{z-index:0;min-width:200px;justify-self:start;margin-top:4px;padding:16px 0;border:0;border-bottom:1px solid var(--orange);background:transparent;cursor:pointer}
+.inquiry-form .form-submit:before{z-index:-1}
+.reply-note{align-self:center;color:var(--soft);font-size:11px}
+.contact-bottom{grid-template-columns:.55fr 1.45fr;gap:5vw}
+.whatsapp-prompt{display:flex;flex-direction:column;gap:14px;color:var(--soft);font-size:13px}
+.whatsapp-link{display:inline-flex;align-items:center;gap:10px;color:var(--white);font:10px var(--display);letter-spacing:.08em;text-transform:uppercase}
+.whatsapp-link svg{width:18px;height:18px;color:var(--orange);transition:transform .25s}
+.whatsapp-link:hover svg{transform:translateX(4px)}
+.contact-details{grid-template-columns:1.25fr 1fr .8fr .7fr}
+.faq{background:var(--dark)}
+.faq-list{max-width:970px;margin:55px 0 0 auto;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{display:grid;grid-template-columns:58px 1fr 20px;gap:16px;align-items:center;padding:25px 4px;cursor:pointer;list-style:none;font:500 clamp(17px,2vw,23px) var(--display);letter-spacing:-.03em}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-number{color:var(--orange);font:10px var(--display);letter-spacing:.1em}
+.faq-item summary i{position:relative;width:18px;height:18px}
+.faq-item summary i:before,.faq-item summary i:after{content:'';position:absolute;left:3px;right:3px;top:8px;height:1px;background:var(--orange);transition:transform .25s}
+.faq-item summary i:after{transform:rotate(90deg)}
+.faq-item[open] summary i:after{transform:rotate(0)}
+.faq-item>p{max-width:620px;margin:0 45px 25px 78px;color:var(--soft);font-size:13px;line-height:1.8;animation:faq-in .3s ease both}
+@keyframes faq-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+.faq-more{margin:38px 0 0 auto;max-width:970px;color:var(--soft);font-size:12px;line-height:1.8}
+.faq-more a{color:var(--white);text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:4px}
+@media(max-width:900px){.contact-top{grid-template-columns:1fr;gap:44px}.contact-copy{max-width:650px}.contact-bottom{grid-template-columns:1fr;gap:30px}.contact-details{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.contact-top{margin:45px 0 55px}.contact-form-wrap{padding:24px 20px}.inquiry-form{grid-template-columns:1fr;gap:22px}.inquiry-form label:nth-child(n){grid-column:1}.reply-note{grid-column:1}.contact-details{grid-template-columns:1fr 1fr}.faq-list{margin-top:40px}.faq-item summary{grid-template-columns:36px 1fr 20px;padding:21px 0;gap:10px}.faq-item>p{margin-left:46px}.faq-more{margin-top:30px}}
+@media(max-width:430px){.inquiry-form{grid-template-columns:1fr}.contact-details{grid-template-columns:1fr}.faq-item summary{font-size:17px}.faq-item>p{margin-right:22px}}
+@media(prefers-reduced-motion:reduce){.faq-item>p{animation:none}}
